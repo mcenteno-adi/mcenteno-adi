@@ -16,7 +16,7 @@
 
 <ul>
     <li><b>Degree</b>: BS in Computer Engineering</li>
-    <li><b>Interests</b>: Software Development, Machine Learning, RestAPI</li>
+    <li><b>Interests</b>: Software Engineerings, Automation, RestAPI</li>
     <li><b>Learning</b>: Automation in Python</li>
 </ul>
 
